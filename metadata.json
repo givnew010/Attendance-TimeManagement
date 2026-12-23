@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة الحضور والانصراف والدوام",
+  "description": "نظام مؤسسي متكامل لإدارة الحضور والانصراف والدوام والورديات والاستثناءات والاعتمادات وسجل التدقيق بواجهة عربية RTL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
